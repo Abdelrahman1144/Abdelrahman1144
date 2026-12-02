@@ -5,6 +5,7 @@
 | | App |
 |:---:|---|
 | <img src="assets/jahati.png" width="96" height="96" alt="Jahati"> | **[Jahati](https://github.com/Abdelrahman1144/jahati)**<br>جهاتي<br>Arabic contacts and dialer.<br>[Download](https://github.com/Abdelrahman1144/jahati/releases/latest) |
+| <img src="assets/filemanager.png" width="96" height="96" alt="File Manager"> | **[File Manager](https://github.com/Abdelrahman1144/file-manager)**<br>مدير الملفات<br>Offline Arabic file manager with Shizuku.<br>[Download](https://github.com/Abdelrahman1144/file-manager/releases/latest) |
 | <img src="assets/voice-writer.png" width="96" height="96" alt="Voice Writer"> | **[Voice Writer](https://github.com/Abdelrahman1144/voice-writer)**<br>كاتب الصوت<br>Offline speech to text (Whisper).<br>[Download](https://github.com/Abdelrahman1144/voice-writer/releases/latest) |
 | <img src="assets/hisabat-ledger.png" width="96" height="96" alt="Hisabat Ledger"> | **[Hisabat Ledger](https://github.com/Abdelrahman1144/hisabat-ledger)**<br>دفتر الحسابات<br>Customer debt ledger.<br>[Download](https://github.com/Abdelrahman1144/hisabat-ledger/releases/latest) |
 | <img src="assets/matches-live-tv.png" width="96" height="96" alt="Matches & Live TV"> | **[Matches & Live TV](https://github.com/Abdelrahman1144/matches-live-tv)**<br>مباريات وقنوات<br>جدول المباريات وقنوات تلفزيونية مفتوحة مجانًا.<br>Match schedule and free open live TV channels.<br>[Download](https://github.com/Abdelrahman1144/matches-live-tv/releases/latest) |
