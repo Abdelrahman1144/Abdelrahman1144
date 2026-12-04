@@ -8,10 +8,10 @@
 
 *Arabic-first Android apps. Free, no ads. Every app has a releases page with a ready APK.*
 
-![9 apps](https://img.shields.io/badge/9%20apps?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![free, no ads](https://img.shields.io/badge/free,%20no%20ads?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![Arabic first](https://img.shields.io/badge/Arabic%20first?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![license All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved?style=for-the-badge&labelColor=4C1D95&color=6D28D9)
+![apps 9](https://img.shields.io/badge/apps-9-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![free, no ads](https://img.shields.io/badge/free,%20no%20ads-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![Arabic first](https://img.shields.io/badge/Arabic%20first-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![license All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved-6D28D9?style=for-the-badge&labelColor=4C1D95&color=6D28D9)
 
 [🎯 مين أنا](#s1) · [✨ التطبيقات](#s2) · [📥 التركيب](#s3) · [🔄 التحديث](#s4) · [✨ Full features in English](#s5) · [🔒 التوافق والخصوصية](#s6) · [👨‍💻 المطور](#s7)
 
