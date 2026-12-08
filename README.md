@@ -8,7 +8,7 @@
 
 *Arabic-first Android apps. Free, no ads. Every app has a releases page with a ready APK.*
 
-![apps 9](https://img.shields.io/badge/apps-9-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![apps 10](https://img.shields.io/badge/apps-10-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
 ![free, no ads](https://img.shields.io/badge/free,%20no%20ads-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
 ![Arabic first](https://img.shields.io/badge/Arabic%20first-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
 ![license All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved-6D28D9?style=for-the-badge&labelColor=4C1D95&color=6D28D9)
@@ -55,6 +55,7 @@ I build Arabic-first Android apps: free, no ads, right-to-left interface, data o
 | <img src="assets/nazzilha.png" width="64" height="64" alt="Nazzilha"> | **[Nazzilha](https://github.com/Abdelrahman1144/nazzilha)**<br>نزّلها<br>تحميل فيديو وصوت وصور، بدون إعلانات.<br>Video, audio and photo downloader. Ad-free.<br>[⬇️ تحميل](https://github.com/Abdelrahman1144/nazzilha/releases/latest) | تحميل فيديو وصوت وصور، بدون إعلانات.<br>Video, audio and photo downloader. Ad-free. |
 | <img src="assets/wallet.png" width="64" height="64" alt="Wallet"> | **[Wallet](https://github.com/Abdelrahman1144/wallet)**<br>المحفظة<br>وثائق وبطاقات، مشفّرة على الهاتف.<br>Documents and cards wallet.<br>[⬇️ تحميل](https://github.com/Abdelrahman1144/wallet/releases/latest) | وثائق وبطاقات، مشفّرة على الهاتف.<br>Documents and cards wallet. |
 | <img src="assets/torch-flashlight.png" width="64" height="64" alt="Torch"> | **[Torch](https://github.com/Abdelrahman1144/torch-flashlight)**<br>الكشّاف<br>كشاف بويدجت مرن.<br>Flashlight with resizable widget.<br>[⬇️ تحميل](https://github.com/Abdelrahman1144/torch-flashlight/releases/latest) | كشاف بويدجت مرن.<br>Flashlight with resizable widget. |
+| <img src="assets/sunplay.png" width="64" height="64" alt="SunPlay"> | **[SunPlay](https://github.com/Abdelrahman1144/sunplay)**<br>صن بلاي<br>مشغّل قنوات IPTV عربي، بدون إعلانات، مع تحديث داخلي.<br>Arabic IPTV player with built-in updates.<br>[⬇️ تحميل](https://github.com/Abdelrahman1144/sunplay/releases/latest) | مشغّل قنوات IPTV عربي، بدون إعلانات، مع تحديث داخلي.<br>Arabic IPTV player with built-in updates. |
 
 
 <a id="s3"></a>
@@ -77,7 +78,7 @@ I build Arabic-first Android apps: free, no ads, right-to-left interface, data o
 
 ## ✨ Full features in English
 
-- Nine Android apps, all with an Arabic right-to-left interface (some with English too).
+- Ten Android apps, all with an Arabic right-to-left interface (some with English too).
 - Free, no ads, no account, no subscription.
 - Data stays on the phone in every app that stores data.
 - Each app has its own repository with a README that lists its real features, its permissions, and how to install it.
